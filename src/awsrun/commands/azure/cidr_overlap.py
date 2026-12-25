@@ -75,7 +75,7 @@ class _CIDR:
         """Return `True` if `other` overlaps with this CIDR."""
         # If the VNETs are the same, then there is no overlap. This can happen
         # when a VNET is shared between accounts. Each account will have the
-        # same CDIR block, so we make sure they aren't the same VNET.
+        # same CIDR block, so we make sure they aren't the same VNET.
         if self.vnet == other.vnet:
             return False
         return self.block.overlaps(other.block)

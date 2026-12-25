@@ -34,7 +34,7 @@ following submodules:
 : The core module to execute a command across one or more accounts. You will
 find the `awsrun.runner.AccountRunner` and `awsrun.runner.Command` classes
 defined in this module. Build your own commands by subclassing the base class.
-See the [User-Defined Commmands](#user-defined-commands) next for more
+See the [User-Defined Commands](#user-defined-commands) next for more
 information.
 
 `awsrun.session`
@@ -42,12 +42,12 @@ information.
 to provide Boto3 sessions pre-loaded with credentials. Included are several
 built-in implementations such as `awsrun.session.aws.CredsViaProfile`,
 `awsrun.session.aws.CredsViaSAML`, and `awsrun.session.aws.CredsViaCrossAccount`.
-This module can be used outside of awsurn in other scripts. The module
+This module can be used outside of awsrun in other scripts. The module
 documentation includes a user guide on how to do so.
 
 ### User-Defined Commands
 
-To get the most benefit from awsrun, one typically writes their own used-defined
+To get the most benefit from awsrun, one typically writes their own user-defined
 commands. Please refer to the `awsrun.commands` page for an extensive user guide
 on building commands. In summary, a command is nothing more than a single Python
 file that contains a subclass of `awsrun.runner.Command`. After the command has

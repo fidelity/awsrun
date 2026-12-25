@@ -367,9 +367,9 @@ includes the following:
 
 ### v3.0.0
 
-- **BREAKING CHANGE**: Installation via `pip install awsurn` no longer installs
+- **BREAKING CHANGE**: Installation via `pip install awsrun` no longer installs
   all of the dependencies for `awsrun`, `azurerun`, and the bundled commands.
-  Instead, users must now specify which optional dependendencies to install.
+  Instead, users must now specify which optional dependencies to install.
   See Installation section above for details. Note: while the major version
   was bumped, there are no API changes to awsrun. This was bumped from "2"
   to "3" solely to bring awareness to the different installation instructions.
