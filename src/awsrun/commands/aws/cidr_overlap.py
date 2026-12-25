@@ -79,7 +79,7 @@ class _CIDR:
         """Return `True` if `other` overlaps with this CIDR."""
         # If the VPCs are the same, then there is no overlap. This can happen
         # when a VPC is shared between accounts. Each account will have the
-        # same CDIR block, so we make sure they aren't the same VPC.
+        # same CIDR block, so we make sure they aren't the same VPC.
         if self.vpc == other.vpc:
             return False
         return self.block.overlaps(other.block)
